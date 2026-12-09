@@ -259,6 +259,7 @@ Here is a list of free tools for creators to download and use on the side of VRC
 - [Kenney Assets](https://kenney.nl/assets) - Free game assets, no strings attached
 - [Lowlypoly](https://lowlypoly.com/) - Low poly 3d models and game textures, many are free
 - [Małopolska’s Virtual Museums](https://sketchfab.com/WirtualneMuzeaMalopolski) - 1,000 cultural heritage 3D models launched to the public domain
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - 8,573+ free CC0 1.0 GLB 3D models across 38 categories (public domain, no attribution or signup required)
 - [Nobiax Assets](https://assetstore.unity.com/publishers/4986) - Ton of free assets of high quality from Unity assetstore
 - [Open Game Art](https://opengameart.org/) - Free to use assets including models and sprites
   - [Photo resources for making textures](https://opengameart.org/content/photo-resources-for-making-textures) - Make seamless textures
