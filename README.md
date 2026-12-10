@@ -251,6 +251,7 @@ Here is a list of free tools for creators to download and use on the side of VRC
 - [3dtextures](https://3dtextures.me/) - Free seamless textures with PBR maps
 - [Artstation](https://www.artstation.com/marketplace) - Resources for artists and marketplace
 - [Blendswap](https://www.blendswap.com/) - Models, some may need cleanup
+- [Modelfy Online 3D Viewer & Converter](https://modelfy.art/3d-tools/online-viewer) - Free browser-based 3D viewer and 128-format converter for inspecting and converting FBX, GLB, OBJ, and STL avatar assets.
 - [Booth.pm](https://booth.pm/en/search/VRChat) - Indie marketplace with huge selection of goods and tools for VRChat 
 - [cc0textures](https://cc0textures.com/) - CC0 PBR Materials For Anyone And Any Purpose
 - [Freesound](https://freesound.org/) - Audio, a lot needs cleanup
